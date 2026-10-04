@@ -1,0 +1,561 @@
+{
+  "metadata": {
+    "description": "Curated glioblastoma biomarker loci used as positive labels for node classification. Compiled from the Cancer Gene Census, GeneCards, DisGeNET, and the glioblastoma literature.",
+    "sources": [
+      "Cancer Gene Census",
+      "GeneCards",
+      "DisGeNET",
+      "GBM Literature"
+    ],
+    "date_created": "2026-02-24",
+    "total_entries": 143,
+    "counts_by_type": {
+      "mRNA": 67,
+      "miRNA": 48,
+      "lncRNA": 28
+    },
+    "content_sha256_at_documentation": "44c8ae41673fccedd57a26a4cd2ab6dd8dfa6b029ea45ba519f911885bbcbe66",
+    "documented_on": "2026-09-06",
+    "provenance_limitations": {
+      "per_entry_citation": "NOT RECORDED. The set was assembled without storing, for each locus, which of the four sources it came from or the supporting reference. Per-entry attributions cannot be reconstructed from the compiled file and have deliberately NOT been inferred.",
+      "source_versions": "NOT PINNED. Database release versions and access dates for the Cancer Gene Census, GeneCards, and DisGeNET were not recorded, so the set cannot be regenerated exactly from its sources.",
+      "consequence": "This set determines the positive labels, and its concentration on miRNA (48 of 143 entries; 26 of the 31 loci that map onto graph nodes) is the proximate cause of the node-type confound reported in the manuscript. Its provenance is therefore load-bearing, and a versioned, per-entry-sourced replacement is the single change most likely to alter the study's conclusions."
+    },
+    "identifier_conventions": {
+      "mRNA": "HGNC symbol plus Ensembl gene ID (ENSG).",
+      "lncRNA": "HGNC symbol plus Ensembl gene ID (ENSG).",
+      "miRNA": "miRBase precursor identifier (hsa-mir-*). Mature-strand names (-3p/-5p) and historical aliases are NOT expanded, which is a known limitation of the novelty screen reported in the manuscript."
+    },
+    "label_mapping_note": "Of the 143 entries, 31 map onto nodes in the 2,075-node heterogeneous graph: 3 mRNA, 2 lncRNA, and 26 miRNA. The remainder are not differentially expressed in this cohort and so are absent from the graph."
+  },
+  "mRNA": [
+    {
+      "symbol": "EGFR",
+      "ensembl_id": "ENSG00000146648"
+    },
+    {
+      "symbol": "TP53",
+      "ensembl_id": "ENSG00000141510"
+    },
+    {
+      "symbol": "PTEN",
+      "ensembl_id": "ENSG00000171862"
+    },
+    {
+      "symbol": "IDH1",
+      "ensembl_id": "ENSG00000138413"
+    },
+    {
+      "symbol": "IDH2",
+      "ensembl_id": "ENSG00000182054"
+    },
+    {
+      "symbol": "MGMT",
+      "ensembl_id": "ENSG00000170430"
+    },
+    {
+      "symbol": "TERT",
+      "ensembl_id": "ENSG00000164362"
+    },
+    {
+      "symbol": "ATRX",
+      "ensembl_id": "ENSG00000085224"
+    },
+    {
+      "symbol": "NF1",
+      "ensembl_id": "ENSG00000196712"
+    },
+    {
+      "symbol": "PIK3CA",
+      "ensembl_id": "ENSG00000121879"
+    },
+    {
+      "symbol": "PIK3R1",
+      "ensembl_id": "ENSG00000145675"
+    },
+    {
+      "symbol": "RB1",
+      "ensembl_id": "ENSG00000139687"
+    },
+    {
+      "symbol": "CDK4",
+      "ensembl_id": "ENSG00000135446"
+    },
+    {
+      "symbol": "CDK6",
+      "ensembl_id": "ENSG00000105810"
+    },
+    {
+      "symbol": "CDKN2A",
+      "ensembl_id": "ENSG00000147889"
+    },
+    {
+      "symbol": "CDKN2B",
+      "ensembl_id": "ENSG00000147883"
+    },
+    {
+      "symbol": "MDM2",
+      "ensembl_id": "ENSG00000135679"
+    },
+    {
+      "symbol": "MDM4",
+      "ensembl_id": "ENSG00000198625"
+    },
+    {
+      "symbol": "PDGFRA",
+      "ensembl_id": "ENSG00000134853"
+    },
+    {
+      "symbol": "MET",
+      "ensembl_id": "ENSG00000105976"
+    },
+    {
+      "symbol": "FGFR1",
+      "ensembl_id": "ENSG00000077782"
+    },
+    {
+      "symbol": "FGFR3",
+      "ensembl_id": "ENSG00000068078"
+    },
+    {
+      "symbol": "ERBB2",
+      "ensembl_id": "ENSG00000141736"
+    },
+    {
+      "symbol": "BRAF",
+      "ensembl_id": "ENSG00000157764"
+    },
+    {
+      "symbol": "KRAS",
+      "ensembl_id": "ENSG00000133703"
+    },
+    {
+      "symbol": "NRAS",
+      "ensembl_id": "ENSG00000213281"
+    },
+    {
+      "symbol": "AKT1",
+      "ensembl_id": "ENSG00000142208"
+    },
+    {
+      "symbol": "MTOR",
+      "ensembl_id": "ENSG00000198793"
+    },
+    {
+      "symbol": "VEGFA",
+      "ensembl_id": "ENSG00000112715"
+    },
+    {
+      "symbol": "KDR",
+      "ensembl_id": "ENSG00000128052"
+    },
+    {
+      "symbol": "FLT1",
+      "ensembl_id": "ENSG00000102755"
+    },
+    {
+      "symbol": "NOTCH1",
+      "ensembl_id": "ENSG00000148400"
+    },
+    {
+      "symbol": "NOTCH2",
+      "ensembl_id": "ENSG00000134250"
+    },
+    {
+      "symbol": "HIF1A",
+      "ensembl_id": "ENSG00000100644"
+    },
+    {
+      "symbol": "STAT3",
+      "ensembl_id": "ENSG00000168610"
+    },
+    {
+      "symbol": "MYC",
+      "ensembl_id": "ENSG00000136997"
+    },
+    {
+      "symbol": "MYCN",
+      "ensembl_id": "ENSG00000134323"
+    },
+    {
+      "symbol": "SOX2",
+      "ensembl_id": "ENSG00000181449"
+    },
+    {
+      "symbol": "OLIG2",
+      "ensembl_id": "ENSG00000205927"
+    },
+    {
+      "symbol": "GFAP",
+      "ensembl_id": "ENSG00000131095"
+    },
+    {
+      "symbol": "NES",
+      "ensembl_id": "ENSG00000132688"
+    },
+    {
+      "symbol": "VIM",
+      "ensembl_id": "ENSG00000026025"
+    },
+    {
+      "symbol": "CHI3L1",
+      "ensembl_id": "ENSG00000133048"
+    },
+    {
+      "symbol": "S100B",
+      "ensembl_id": "ENSG00000160307"
+    },
+    {
+      "symbol": "BCL2",
+      "ensembl_id": "ENSG00000171791"
+    },
+    {
+      "symbol": "BAX",
+      "ensembl_id": "ENSG00000087088"
+    },
+    {
+      "symbol": "CASP3",
+      "ensembl_id": "ENSG00000164305"
+    },
+    {
+      "symbol": "CASP9",
+      "ensembl_id": "ENSG00000132906"
+    },
+    {
+      "symbol": "BIRC5",
+      "ensembl_id": "ENSG00000089685"
+    },
+    {
+      "symbol": "XIAP",
+      "ensembl_id": "ENSG00000101966"
+    },
+    {
+      "symbol": "MMP2",
+      "ensembl_id": "ENSG00000087245"
+    },
+    {
+      "symbol": "MMP9",
+      "ensembl_id": "ENSG00000100985"
+    },
+    {
+      "symbol": "TIMP1",
+      "ensembl_id": "ENSG00000102265"
+    },
+    {
+      "symbol": "CD44",
+      "ensembl_id": "ENSG00000026508"
+    },
+    {
+      "symbol": "ITGAV",
+      "ensembl_id": "ENSG00000138448"
+    },
+    {
+      "symbol": "ITGB3",
+      "ensembl_id": "ENSG00000259207"
+    },
+    {
+      "symbol": "IL6",
+      "ensembl_id": "ENSG00000136244"
+    },
+    {
+      "symbol": "IL8",
+      "ensembl_id": null
+    },
+    {
+      "symbol": "CXCL12",
+      "ensembl_id": "ENSG00000107562"
+    },
+    {
+      "symbol": "CCL2",
+      "ensembl_id": "ENSG00000108691"
+    },
+    {
+      "symbol": "TGFB1",
+      "ensembl_id": "ENSG00000105329"
+    },
+    {
+      "symbol": "TGFBR1",
+      "ensembl_id": "ENSG00000106799"
+    },
+    {
+      "symbol": "EZH2",
+      "ensembl_id": "ENSG00000106462"
+    },
+    {
+      "symbol": "BMI1",
+      "ensembl_id": "ENSG00000168283"
+    },
+    {
+      "symbol": "PROM1",
+      "ensembl_id": "ENSG00000007062"
+    },
+    {
+      "symbol": "ALDH1A1",
+      "ensembl_id": "ENSG00000165092"
+    },
+    {
+      "symbol": "NANOG",
+      "ensembl_id": "ENSG00000111704"
+    }
+  ],
+  "miRNA": [
+    {
+      "id": "hsa-mir-21"
+    },
+    {
+      "id": "hsa-mir-10b"
+    },
+    {
+      "id": "hsa-mir-221"
+    },
+    {
+      "id": "hsa-mir-222"
+    },
+    {
+      "id": "hsa-mir-155"
+    },
+    {
+      "id": "hsa-mir-17"
+    },
+    {
+      "id": "hsa-mir-19a"
+    },
+    {
+      "id": "hsa-mir-19b"
+    },
+    {
+      "id": "hsa-mir-20a"
+    },
+    {
+      "id": "hsa-mir-92a"
+    },
+    {
+      "id": "hsa-mir-93"
+    },
+    {
+      "id": "hsa-mir-106a"
+    },
+    {
+      "id": "hsa-mir-15a"
+    },
+    {
+      "id": "hsa-mir-16"
+    },
+    {
+      "id": "hsa-mir-34a"
+    },
+    {
+      "id": "hsa-mir-128"
+    },
+    {
+      "id": "hsa-mir-124"
+    },
+    {
+      "id": "hsa-mir-137"
+    },
+    {
+      "id": "hsa-mir-7"
+    },
+    {
+      "id": "hsa-mir-181a"
+    },
+    {
+      "id": "hsa-mir-181b"
+    },
+    {
+      "id": "hsa-mir-181c"
+    },
+    {
+      "id": "hsa-mir-26a"
+    },
+    {
+      "id": "hsa-mir-26b"
+    },
+    {
+      "id": "hsa-mir-451"
+    },
+    {
+      "id": "hsa-mir-145"
+    },
+    {
+      "id": "hsa-mir-146a"
+    },
+    {
+      "id": "hsa-mir-146b"
+    },
+    {
+      "id": "hsa-mir-9"
+    },
+    {
+      "id": "hsa-mir-125b"
+    },
+    {
+      "id": "hsa-mir-126"
+    },
+    {
+      "id": "hsa-mir-132"
+    },
+    {
+      "id": "hsa-mir-182"
+    },
+    {
+      "id": "hsa-mir-183"
+    },
+    {
+      "id": "hsa-mir-210"
+    },
+    {
+      "id": "hsa-mir-296"
+    },
+    {
+      "id": "hsa-mir-330"
+    },
+    {
+      "id": "hsa-mir-335"
+    },
+    {
+      "id": "hsa-mir-340"
+    },
+    {
+      "id": "hsa-mir-342"
+    },
+    {
+      "id": "hsa-mir-195"
+    },
+    {
+      "id": "hsa-mir-218"
+    },
+    {
+      "id": "hsa-mir-219"
+    },
+    {
+      "id": "hsa-mir-323"
+    },
+    {
+      "id": "hsa-mir-326"
+    },
+    {
+      "id": "hsa-mir-328"
+    },
+    {
+      "id": "hsa-mir-504"
+    },
+    {
+      "id": "hsa-mir-873"
+    }
+  ],
+  "lncRNA": [
+    {
+      "symbol": "HOTAIR",
+      "ensembl_id": "ENSG00000228630"
+    },
+    {
+      "symbol": "MALAT1",
+      "ensembl_id": "ENSG00000251562"
+    },
+    {
+      "symbol": "H19",
+      "ensembl_id": "ENSG00000130600"
+    },
+    {
+      "symbol": "MEG3",
+      "ensembl_id": "ENSG00000214548"
+    },
+    {
+      "symbol": "GAS5",
+      "ensembl_id": "ENSG00000234741"
+    },
+    {
+      "symbol": "NEAT1",
+      "ensembl_id": "ENSG00000245532"
+    },
+    {
+      "symbol": "XIST",
+      "ensembl_id": "ENSG00000229807"
+    },
+    {
+      "symbol": "TUG1",
+      "ensembl_id": "ENSG00000253352"
+    },
+    {
+      "symbol": "CRNDE",
+      "ensembl_id": "ENSG00000245694"
+    },
+    {
+      "symbol": "CASC2",
+      "ensembl_id": "ENSG00000177640"
+    },
+    {
+      "symbol": "ANRIL",
+      "ensembl_id": "ENSG00000240498"
+    },
+    {
+      "symbol": "UCA1",
+      "ensembl_id": "ENSG00000214049"
+    },
+    {
+      "symbol": "SNHG1",
+      "ensembl_id": "ENSG00000255717"
+    },
+    {
+      "symbol": "SNHG6",
+      "ensembl_id": "ENSG00000245910"
+    },
+    {
+      "symbol": "SNHG7",
+      "ensembl_id": "ENSG00000233016"
+    },
+    {
+      "symbol": "SNHG12",
+      "ensembl_id": "ENSG00000197989"
+    },
+    {
+      "symbol": "SNHG14",
+      "ensembl_id": "ENSG00000224078"
+    },
+    {
+      "symbol": "SNHG15",
+      "ensembl_id": "ENSG00000232956"
+    },
+    {
+      "symbol": "PVT1",
+      "ensembl_id": "ENSG00000249859"
+    },
+    {
+      "symbol": "LINC00152",
+      "ensembl_id": null
+    },
+    {
+      "symbol": "LINC00511",
+      "ensembl_id": "ENSG00000227036"
+    },
+    {
+      "symbol": "LINC01116",
+      "ensembl_id": "ENSG00000163364"
+    },
+    {
+      "symbol": "AGAP2-AS1",
+      "ensembl_id": "ENSG00000255737"
+    },
+    {
+      "symbol": "SOX2OT",
+      "ensembl_id": null
+    },
+    {
+      "symbol": "TP73-AS1",
+      "ensembl_id": null
+    },
+    {
+      "symbol": "HOXA11-AS",
+      "ensembl_id": "ENSG00000240990"
+    },
+    {
+      "symbol": "FOXD2-AS1",
+      "ensembl_id": "ENSG00000237424"
+    },
+    {
+      "symbol": "ZFAS1",
+      "ensembl_id": "ENSG00000177410"
+    }
+  ]
+}
